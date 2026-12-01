@@ -1,8 +1,8 @@
 {
   "_nota": "Watchlist screener.payedlegacy.my — dipilih SEMULA secara automatik setiap minggu oleh discover_watchlist.py (enjin Global Mega-Breakout & Volume Surge). Kaunter besar dalam 'anchors' dikekalkan; selebihnya ialah calon terbaik minggu ini. PENTING: kaunter Bursa Malaysia guna KOD ANGKA Yahoo Finance (cth 5398.KL = Gamuda). 'sector' ialah label untuk penapis di index.html. 'bursaCode' untuk padanan senarai Syariah SC.",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "generatedBy": "discover_watchlist.py (mingguan)",
-  "generatedAtMYT": "24 Nov 2026, 09:00 AM (MYT)",
+  "generatedAtMYT": "01 Dec 2026, 09:00 AM (MYT)",
   "anchors": {
     "KLSE": [
       "MAYBANK",
@@ -33,7 +33,7 @@
   },
   "ringkasan": {
     "KLSE": {
-      "calon": 157,
+      "calon": 149,
       "dipilih": 55,
       "anchors": 14
     },
@@ -165,188 +165,132 @@
       "bursaCode": "5202"
     },
     {
-      "symbol": "WASCO",
-      "ticker": "5142.KL",
-      "tvSymbol": "MYX:WASCO",
-      "market": "KLSE",
-      "sector": "Energy",
-      "bursaCode": "5142"
-    },
-    {
-      "symbol": "DELEUM",
-      "ticker": "5132.KL",
-      "tvSymbol": "MYX:DELEUM",
-      "market": "KLSE",
-      "sector": "Industrials",
-      "bursaCode": "5132"
-    },
-    {
-      "symbol": "HARNLEN",
-      "ticker": "7501.KL",
-      "tvSymbol": "MYX:HARNLEN",
+      "symbol": "DRBHCOM",
+      "ticker": "1619.KL",
+      "tvSymbol": "MYX:DRBHCOM",
       "market": "KLSE",
       "sector": "Consumer",
-      "bursaCode": "7501"
+      "bursaCode": "1619"
     },
     {
-      "symbol": "LHI",
-      "ticker": "6633.KL",
-      "tvSymbol": "MYX:LHI",
-      "market": "KLSE",
-      "sector": "Lain-lain",
-      "bursaCode": "6633"
-    },
-    {
-      "symbol": "TAANN",
-      "ticker": "5012.KL",
-      "tvSymbol": "MYX:TAANN",
-      "market": "KLSE",
-      "sector": "Energy",
-      "bursaCode": "5012"
-    },
-    {
-      "symbol": "GTA",
-      "ticker": "0469.KL",
-      "tvSymbol": "MYX:GTA",
+      "symbol": "SKBSHUT",
+      "ticker": "7115.KL",
+      "tvSymbol": "MYX:SKBSHUT",
       "market": "KLSE",
       "sector": "Industrials",
-      "bursaCode": "0469"
+      "bursaCode": "7115"
     },
     {
-      "symbol": "TGUAN",
-      "ticker": "7034.KL",
-      "tvSymbol": "MYX:TGUAN",
-      "market": "KLSE",
-      "sector": "Lain-lain",
-      "bursaCode": "7034"
-    },
-    {
-      "symbol": "GCB",
-      "ticker": "5102.KL",
-      "tvSymbol": "MYX:GCB",
-      "market": "KLSE",
-      "sector": "Consumer",
-      "bursaCode": "5102"
-    },
-    {
-      "symbol": "ENPRO",
-      "ticker": "0367.KL",
-      "tvSymbol": "MYX:ENPRO",
-      "market": "KLSE",
-      "sector": "Consumer",
-      "bursaCode": "0367"
-    },
-    {
-      "symbol": "99SMART",
-      "ticker": "5326.KL",
-      "tvSymbol": "MYX:99SMART",
-      "market": "KLSE",
-      "sector": "Consumer",
-      "bursaCode": "5326"
-    },
-    {
-      "symbol": "BNASTRA",
-      "ticker": "7195.KL",
-      "tvSymbol": "MYX:BNASTRA",
-      "market": "KLSE",
-      "sector": "Industrials",
-      "bursaCode": "7195"
-    },
-    {
-      "symbol": "FOCUSP",
-      "ticker": "0157.KL",
-      "tvSymbol": "MYX:FOCUSP",
-      "market": "KLSE",
-      "sector": "Consumer",
-      "bursaCode": "0157"
-    },
-    {
-      "symbol": "HAPSENG",
-      "ticker": "3034.KL",
-      "tvSymbol": "MYX:HAPSENG",
-      "market": "KLSE",
-      "sector": "Lain-lain",
-      "bursaCode": "3034"
-    },
-    {
-      "symbol": "WCEHB",
-      "ticker": "3565.KL",
-      "tvSymbol": "MYX:WCEHB",
-      "market": "KLSE",
-      "sector": "Industrials",
-      "bursaCode": "3565"
-    },
-    {
-      "symbol": "CHINHIN",
-      "ticker": "5273.KL",
-      "tvSymbol": "MYX:CHINHIN",
-      "market": "KLSE",
-      "sector": "Industrials",
-      "bursaCode": "5273"
-    },
-    {
-      "symbol": "QES",
-      "ticker": "0196.KL",
-      "tvSymbol": "MYX:QES",
-      "market": "KLSE",
-      "sector": "Technology",
-      "bursaCode": "0196"
-    },
-    {
-      "symbol": "SCICOM",
-      "ticker": "0099.KL",
-      "tvSymbol": "MYX:SCICOM",
-      "market": "KLSE",
-      "sector": "Industrials",
-      "bursaCode": "0099"
-    },
-    {
-      "symbol": "SIMEPROP",
-      "ticker": "5288.KL",
-      "tvSymbol": "MYX:SIMEPROP",
+      "symbol": "AEONCR",
+      "ticker": "5139.KL",
+      "tvSymbol": "MYX:AEONCR",
       "market": "KLSE",
       "sector": "Finance",
-      "bursaCode": "5288"
+      "bursaCode": "5139"
     },
     {
-      "symbol": "THMY",
-      "ticker": "0375.KL",
-      "tvSymbol": "MYX:THMY",
+      "symbol": "MATRIX",
+      "ticker": "5236.KL",
+      "tvSymbol": "MYX:MATRIX",
+      "market": "KLSE",
+      "sector": "Finance",
+      "bursaCode": "5236"
+    },
+    {
+      "symbol": "MAHSING",
+      "ticker": "8583.KL",
+      "tvSymbol": "MYX:MAHSING",
+      "market": "KLSE",
+      "sector": "Finance",
+      "bursaCode": "8583"
+    },
+    {
+      "symbol": "GOHUB",
+      "ticker": "0311.KL",
+      "tvSymbol": "MYX:GOHUB",
+      "market": "KLSE",
+      "sector": "Technology",
+      "bursaCode": "0311"
+    },
+    {
+      "symbol": "KLCC",
+      "ticker": "5235SS.KL",
+      "tvSymbol": "MYX:KLCC",
+      "market": "KLSE",
+      "sector": "Finance",
+      "bursaCode": "5235SS"
+    },
+    {
+      "symbol": "TAKAFUL",
+      "ticker": "6139.KL",
+      "tvSymbol": "MYX:TAKAFUL",
+      "market": "KLSE",
+      "sector": "Finance",
+      "bursaCode": "6139"
+    },
+    {
+      "symbol": "KSL",
+      "ticker": "5038.KL",
+      "tvSymbol": "MYX:KSL",
+      "market": "KLSE",
+      "sector": "Finance",
+      "bursaCode": "5038"
+    },
+    {
+      "symbol": "AMBANK",
+      "ticker": "1015.KL",
+      "tvSymbol": "MYX:AMBANK",
+      "market": "KLSE",
+      "sector": "Finance",
+      "bursaCode": "1015"
+    },
+    {
+      "symbol": "SPRITZER",
+      "ticker": "7103.KL",
+      "tvSymbol": "MYX:SPRITZER",
+      "market": "KLSE",
+      "sector": "Consumer",
+      "bursaCode": "7103"
+    },
+    {
+      "symbol": "SENTRAL",
+      "ticker": "5123.KL",
+      "tvSymbol": "MYX:SENTRAL",
+      "market": "KLSE",
+      "sector": "Finance",
+      "bursaCode": "5123"
+    },
+    {
+      "symbol": "HIAPTEK",
+      "ticker": "5072.KL",
+      "tvSymbol": "MYX:HIAPTEK",
       "market": "KLSE",
       "sector": "Industrials",
-      "bursaCode": "0375"
+      "bursaCode": "5072"
     },
     {
-      "symbol": "PANTECH",
-      "ticker": "5125.KL",
-      "tvSymbol": "MYX:PANTECH",
-      "market": "KLSE",
-      "sector": "Energy",
-      "bursaCode": "5125"
-    },
-    {
-      "symbol": "MCLEAN",
-      "ticker": "0167.KL",
-      "tvSymbol": "MYX:MCLEAN",
+      "symbol": "MTTSL",
+      "ticker": "5352.KL",
+      "tvSymbol": "MYX:MTTSL",
       "market": "KLSE",
       "sector": "Industrials",
-      "bursaCode": "0167"
+      "bursaCode": "5352"
     },
     {
-      "symbol": "SEALINK",
-      "ticker": "5145.KL",
-      "tvSymbol": "MYX:SEALINK",
+      "symbol": "HSSEB",
+      "ticker": "0185.KL",
+      "tvSymbol": "MYX:HSSEB",
       "market": "KLSE",
       "sector": "Industrials",
-      "bursaCode": "5145"
+      "bursaCode": "0185"
     },
     {
-      "symbol": "SOP",
-      "ticker": "5126.KL",
-      "tvSymbol": "MYX:SOP",
+      "symbol": "SSF",
+      "ticker": "0287.KL",
+      "tvSymbol": "MYX:SSF",
       "market": "KLSE",
-      "sector": "Lain-lain",
-      "bursaCode": "5126"
+      "sector": "Consumer",
+      "bursaCode": "0287"
     },
     {
       "symbol": "GASMSIA",
@@ -357,92 +301,12 @@
       "bursaCode": "5209"
     },
     {
-      "symbol": "PJBUMI",
-      "ticker": "7163.KL",
-      "tvSymbol": "MYX:PJBUMI",
+      "symbol": "KTI",
+      "ticker": "0308.KL",
+      "tvSymbol": "MYX:KTI",
       "market": "KLSE",
       "sector": "Finance",
-      "bursaCode": "7163"
-    },
-    {
-      "symbol": "WINSTAR",
-      "ticker": "0336.KL",
-      "tvSymbol": "MYX:WINSTAR",
-      "market": "KLSE",
-      "sector": "Energy",
-      "bursaCode": "0336"
-    },
-    {
-      "symbol": "AMFIRST",
-      "ticker": "5120.KL",
-      "tvSymbol": "MYX:AMFIRST",
-      "market": "KLSE",
-      "sector": "Finance",
-      "bursaCode": "5120"
-    },
-    {
-      "symbol": "MIKROMB",
-      "ticker": "0112.KL",
-      "tvSymbol": "MYX:MIKROMB",
-      "market": "KLSE",
-      "sector": "Technology",
-      "bursaCode": "0112"
-    },
-    {
-      "symbol": "MHB",
-      "ticker": "5186.KL",
-      "tvSymbol": "MYX:MHB",
-      "market": "KLSE",
-      "sector": "Industrials",
-      "bursaCode": "5186"
-    },
-    {
-      "symbol": "ARREIT",
-      "ticker": "5127.KL",
-      "tvSymbol": "MYX:ARREIT",
-      "market": "KLSE",
-      "sector": "Finance",
-      "bursaCode": "5127"
-    },
-    {
-      "symbol": "AVANGAAD",
-      "ticker": "5259.KL",
-      "tvSymbol": "MYX:AVANGAAD",
-      "market": "KLSE",
-      "sector": "Industrials",
-      "bursaCode": "5259"
-    },
-    {
-      "symbol": "SORENTO",
-      "ticker": "0326.KL",
-      "tvSymbol": "MYX:SORENTO",
-      "market": "KLSE",
-      "sector": "Finance",
-      "bursaCode": "0326"
-    },
-    {
-      "symbol": "DXN",
-      "ticker": "5318.KL",
-      "tvSymbol": "MYX:DXN",
-      "market": "KLSE",
-      "sector": "Technology",
-      "bursaCode": "5318"
-    },
-    {
-      "symbol": "LAGENDA",
-      "ticker": "7179.KL",
-      "tvSymbol": "MYX:LAGENDA",
-      "market": "KLSE",
-      "sector": "Finance",
-      "bursaCode": "7179"
-    },
-    {
-      "symbol": "SDCG",
-      "ticker": "0321.KL",
-      "tvSymbol": "MYX:SDCG",
-      "market": "KLSE",
-      "sector": "Industrials",
-      "bursaCode": "0321"
+      "bursaCode": "0308"
     },
     {
       "symbol": "MNRB",
@@ -453,36 +317,172 @@
       "bursaCode": "6459"
     },
     {
-      "symbol": "LUXCHEM",
-      "ticker": "5143.KL",
-      "tvSymbol": "MYX:LUXCHEM",
-      "market": "KLSE",
-      "sector": "Industrials",
-      "bursaCode": "5143"
-    },
-    {
-      "symbol": "RADIUM",
-      "ticker": "5313.KL",
-      "tvSymbol": "MYX:RADIUM",
-      "market": "KLSE",
-      "sector": "Finance",
-      "bursaCode": "5313"
-    },
-    {
-      "symbol": "CITAGLB",
-      "ticker": "7245.KL",
-      "tvSymbol": "MYX:CITAGLB",
-      "market": "KLSE",
-      "sector": "Industrials",
-      "bursaCode": "7245"
-    },
-    {
-      "symbol": "BPROP",
-      "ticker": "4219.KL",
-      "tvSymbol": "MYX:BPROP",
+      "symbol": "KOPI",
+      "ticker": "0338.KL",
+      "tvSymbol": "MYX:KOPI",
       "market": "KLSE",
       "sector": "Consumer",
-      "bursaCode": "4219"
+      "bursaCode": "0338"
+    },
+    {
+      "symbol": "FFB",
+      "ticker": "5306.KL",
+      "tvSymbol": "MYX:FFB",
+      "market": "KLSE",
+      "sector": "Consumer",
+      "bursaCode": "5306"
+    },
+    {
+      "symbol": "IJM",
+      "ticker": "3336.KL",
+      "tvSymbol": "MYX:IJM",
+      "market": "KLSE",
+      "sector": "Industrials",
+      "bursaCode": "3336"
+    },
+    {
+      "symbol": "BURSA",
+      "ticker": "1818.KL",
+      "tvSymbol": "MYX:BURSA",
+      "market": "KLSE",
+      "sector": "Finance",
+      "bursaCode": "1818"
+    },
+    {
+      "symbol": "PETGAS",
+      "ticker": "6033.KL",
+      "tvSymbol": "MYX:PETGAS",
+      "market": "KLSE",
+      "sector": "Energy",
+      "bursaCode": "6033"
+    },
+    {
+      "symbol": "OSK",
+      "ticker": "5053.KL",
+      "tvSymbol": "MYX:OSK",
+      "market": "KLSE",
+      "sector": "Finance",
+      "bursaCode": "5053"
+    },
+    {
+      "symbol": "NADIBHD",
+      "ticker": "0206.KL",
+      "tvSymbol": "MYX:NADIBHD",
+      "market": "KLSE",
+      "sector": "Consumer",
+      "bursaCode": "0206"
+    },
+    {
+      "symbol": "CDB",
+      "ticker": "6947.KL",
+      "tvSymbol": "MYX:CDB",
+      "market": "KLSE",
+      "sector": "Technology",
+      "bursaCode": "6947"
+    },
+    {
+      "symbol": "SCIENTX",
+      "ticker": "4731.KL",
+      "tvSymbol": "MYX:SCIENTX",
+      "market": "KLSE",
+      "sector": "Lain-lain",
+      "bursaCode": "4731"
+    },
+    {
+      "symbol": "SENFONG",
+      "ticker": "5308.KL",
+      "tvSymbol": "MYX:SENFONG",
+      "market": "KLSE",
+      "sector": "Industrials",
+      "bursaCode": "5308"
+    },
+    {
+      "symbol": "CYPARK",
+      "ticker": "5184.KL",
+      "tvSymbol": "MYX:CYPARK",
+      "market": "KLSE",
+      "sector": "Energy",
+      "bursaCode": "5184"
+    },
+    {
+      "symbol": "AXREIT",
+      "ticker": "5106.KL",
+      "tvSymbol": "MYX:AXREIT",
+      "market": "KLSE",
+      "sector": "Finance",
+      "bursaCode": "5106"
+    },
+    {
+      "symbol": "PPB",
+      "ticker": "4065.KL",
+      "tvSymbol": "MYX:PPB",
+      "market": "KLSE",
+      "sector": "Lain-lain",
+      "bursaCode": "4065"
+    },
+    {
+      "symbol": "HKB",
+      "ticker": "0359.KL",
+      "tvSymbol": "MYX:HKB",
+      "market": "KLSE",
+      "sector": "Industrials",
+      "bursaCode": "0359"
+    },
+    {
+      "symbol": "TMK",
+      "ticker": "5330.KL",
+      "tvSymbol": "MYX:TMK",
+      "market": "KLSE",
+      "sector": "Lain-lain",
+      "bursaCode": "5330"
+    },
+    {
+      "symbol": "SDCG",
+      "ticker": "0321.KL",
+      "tvSymbol": "MYX:SDCG",
+      "market": "KLSE",
+      "sector": "Industrials",
+      "bursaCode": "0321"
+    },
+    {
+      "symbol": "TIMECOM",
+      "ticker": "5031.KL",
+      "tvSymbol": "MYX:TIMECOM",
+      "market": "KLSE",
+      "sector": "Technology",
+      "bursaCode": "5031"
+    },
+    {
+      "symbol": "GDB",
+      "ticker": "0198.KL",
+      "tvSymbol": "MYX:GDB",
+      "market": "KLSE",
+      "sector": "Consumer",
+      "bursaCode": "0198"
+    },
+    {
+      "symbol": "3A",
+      "ticker": "0012.KL",
+      "tvSymbol": "MYX:3A",
+      "market": "KLSE",
+      "sector": "Consumer",
+      "bursaCode": "0012"
+    },
+    {
+      "symbol": "ATECH",
+      "ticker": "5302.KL",
+      "tvSymbol": "MYX:ATECH",
+      "market": "KLSE",
+      "sector": "Technology",
+      "bursaCode": "5302"
+    },
+    {
+      "symbol": "MALAKOF",
+      "ticker": "5264.KL",
+      "tvSymbol": "MYX:MALAKOF",
+      "market": "KLSE",
+      "sector": "Energy",
+      "bursaCode": "5264"
     },
     {
       "symbol": "NVDA",
@@ -541,123 +541,123 @@
       "sector": "Technology"
     },
     {
-      "symbol": "KYMR",
-      "ticker": "KYMR",
-      "tvSymbol": "NASDAQ:KYMR",
-      "market": "US",
-      "sector": "Technology"
-    },
-    {
-      "symbol": "ZS",
-      "ticker": "ZS",
-      "tvSymbol": "NASDAQ:ZS",
-      "market": "US",
-      "sector": "Technology"
-    },
-    {
-      "symbol": "BSP",
-      "ticker": "BSP",
-      "tvSymbol": "NASDAQ:BSP",
-      "market": "US",
-      "sector": "Technology"
-    },
-    {
-      "symbol": "CRWD",
-      "ticker": "CRWD",
-      "tvSymbol": "NASDAQ:CRWD",
-      "market": "US",
-      "sector": "Technology"
-    },
-    {
-      "symbol": "BBY",
-      "ticker": "BBY",
-      "tvSymbol": "NYSE:BBY",
+      "symbol": "LIND",
+      "ticker": "LIND",
+      "tvSymbol": "NASDAQ:LIND",
       "market": "US",
       "sector": "Consumer"
     },
     {
-      "symbol": "HPE",
-      "ticker": "HPE",
-      "tvSymbol": "NYSE:HPE",
+      "symbol": "NBIX",
+      "ticker": "NBIX",
+      "tvSymbol": "NASDAQ:NBIX",
       "market": "US",
       "sector": "Technology"
     },
     {
-      "symbol": "ADT",
-      "ticker": "ADT",
-      "tvSymbol": "NYSE:ADT",
+      "symbol": "GEN",
+      "ticker": "GEN",
+      "tvSymbol": "NASDAQ:GEN",
+      "market": "US",
+      "sector": "Technology"
+    },
+    {
+      "symbol": "GEO",
+      "ticker": "GEO",
+      "tvSymbol": "NYSE:GEO",
       "market": "US",
       "sector": "Industrials"
     },
     {
-      "symbol": "ALH",
-      "ticker": "ALH",
-      "tvSymbol": "NYSE:ALH",
-      "market": "US",
-      "sector": "Industrials"
-    },
-    {
-      "symbol": "SJM",
-      "ticker": "SJM",
-      "tvSymbol": "NYSE:SJM",
-      "market": "US",
-      "sector": "Consumer"
-    },
-    {
-      "symbol": "CCC",
-      "ticker": "CCC",
-      "tvSymbol": "NASDAQ:CCC",
-      "market": "US",
-      "sector": "Technology"
-    },
-    {
-      "symbol": "NTSK",
-      "ticker": "NTSK",
-      "tvSymbol": "NASDAQ:NTSK",
-      "market": "US",
-      "sector": "Technology"
-    },
-    {
-      "symbol": "DLTR",
-      "ticker": "DLTR",
-      "tvSymbol": "NASDAQ:DLTR",
-      "market": "US",
-      "sector": "Consumer"
-    },
-    {
-      "symbol": "HAS",
-      "ticker": "HAS",
-      "tvSymbol": "NASDAQ:HAS",
-      "market": "US",
-      "sector": "Consumer"
-    },
-    {
-      "symbol": "BILL",
-      "ticker": "BILL",
-      "tvSymbol": "NYSE:BILL",
-      "market": "US",
-      "sector": "Technology"
-    },
-    {
-      "symbol": "RYN",
-      "ticker": "RYN",
-      "tvSymbol": "NYSE:RYN",
+      "symbol": "SUI",
+      "ticker": "SUI",
+      "tvSymbol": "NYSE:SUI",
       "market": "US",
       "sector": "Finance"
     },
     {
-      "symbol": "BDX",
-      "ticker": "BDX",
-      "tvSymbol": "NYSE:BDX",
+      "symbol": "TGLS",
+      "ticker": "TGLS",
+      "tvSymbol": "NYSE:TGLS",
+      "market": "US",
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "KNTK",
+      "ticker": "KNTK",
+      "tvSymbol": "NYSE:KNTK",
+      "market": "US",
+      "sector": "Industrials"
+    },
+    {
+      "symbol": "LFST",
+      "ticker": "LFST",
+      "tvSymbol": "NASDAQ:LFST",
+      "market": "US",
+      "sector": "Healthcare"
+    },
+    {
+      "symbol": "FNF",
+      "ticker": "FNF",
+      "tvSymbol": "NYSE:FNF",
+      "market": "US",
+      "sector": "Finance"
+    },
+    {
+      "symbol": "SMMT",
+      "ticker": "SMMT",
+      "tvSymbol": "NASDAQ:SMMT",
       "market": "US",
       "sector": "Technology"
     },
     {
-      "symbol": "FLS",
-      "ticker": "FLS",
-      "tvSymbol": "NYSE:FLS",
+      "symbol": "METAM",
+      "ticker": "METAM",
+      "tvSymbol": "NASDAQ:METAM",
       "market": "US",
-      "sector": "Industrials"
+      "sector": "Technology"
+    },
+    {
+      "symbol": "JBS",
+      "ticker": "JBS",
+      "tvSymbol": "NYSE:JBS",
+      "market": "US",
+      "sector": "Consumer"
+    },
+    {
+      "symbol": "MRNA",
+      "ticker": "MRNA",
+      "tvSymbol": "NASDAQ:MRNA",
+      "market": "US",
+      "sector": "Technology"
+    },
+    {
+      "symbol": "WY",
+      "ticker": "WY",
+      "tvSymbol": "NYSE:WY",
+      "market": "US",
+      "sector": "Finance"
+    },
+    {
+      "symbol": "ASH",
+      "ticker": "ASH",
+      "tvSymbol": "NYSE:ASH",
+      "market": "US",
+      "sector": "Consumer"
+    },
+    {
+      "symbol": "TXT",
+      "ticker": "TXT",
+      "tvSymbol": "NYSE:TXT",
+      "market": "US",
+      "sector": "Technology"
+    },
+    {
+      "symbol": "PNFP",
+      "ticker": "PNFP",
+      "tvSymbol": "NYSE:PNFP",
+      "market": "US",
+      "sector": "Finance"
     }
   ]
 }
