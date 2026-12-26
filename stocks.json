@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T00:50:46+08:00",
-    "generatedAtMYT": "26 Dis 2026, 12:50 AM (MYT)",
-    "generatedAtUTC": "2026-12-25T16:50:46+00:00",
+    "generatedAt": "2026-12-26T09:57:43+08:00",
+    "generatedAtMYT": "26 Dis 2026, 9:57 AM (MYT)",
+    "generatedAtUTC": "2026-12-26T01:57:43+00:00",
     "symbolCount": 80,
     "klseCount": 55,
     "usCount": 25,
@@ -133,7 +133,7 @@
         "Bullish Engulfing"
       ],
       "patternSummary": "Bullish Marubozu, Bullish Engulfing",
-      "pe": 11.61,
+      "pe": 11.48,
       "divYield": 6.34,
       "dividendTTM": 0.64,
       "totalDebt": 124174139392.0,
@@ -170,7 +170,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:36+08:00",
+      "updatedAt": "2026-12-26T09:57:35+08:00",
       "shariah": false,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -254,7 +254,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:36+08:00",
+      "updatedAt": "2026-12-26T09:57:35+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -338,7 +338,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:36+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": false,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -422,7 +422,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:37+08:00",
+      "updatedAt": "2026-12-26T09:57:35+08:00",
       "shariah": false,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -506,7 +506,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:36+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -592,7 +592,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:36+08:00",
+      "updatedAt": "2026-12-26T09:57:35+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -676,7 +676,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:37+08:00",
+      "updatedAt": "2026-12-26T09:57:36+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -762,7 +762,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:37+08:00",
+      "updatedAt": "2026-12-26T09:57:36+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -848,7 +848,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:37+08:00",
+      "updatedAt": "2026-12-26T09:57:36+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -932,7 +932,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:37+08:00",
+      "updatedAt": "2026-12-26T09:57:36+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -1018,7 +1018,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:37+08:00",
+      "updatedAt": "2026-12-26T09:57:36+08:00",
       "shariah": false,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -1102,7 +1102,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:38+08:00",
+      "updatedAt": "2026-12-26T09:57:36+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -1186,7 +1186,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:38+08:00",
+      "updatedAt": "2026-12-26T09:57:36+08:00",
       "shariah": false,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -1272,7 +1272,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:38+08:00",
+      "updatedAt": "2026-12-26T09:57:36+08:00",
       "shariah": false,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -1358,7 +1358,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:38+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -1442,7 +1442,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:38+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -1526,7 +1526,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:38+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -1612,7 +1612,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:38+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -1698,7 +1698,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:38+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -1785,7 +1785,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:38+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -1871,7 +1871,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:38+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -1955,7 +1955,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:38+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": false,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -2039,7 +2039,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:39+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -2126,7 +2126,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:39+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -2212,7 +2212,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:39+08:00",
+      "updatedAt": "2026-12-26T09:57:37+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -2298,7 +2298,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:39+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": false,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -2382,7 +2382,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:39+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -2466,7 +2466,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:39+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -2550,7 +2550,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:39+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -2634,7 +2634,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:39+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -2720,7 +2720,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:39+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -2806,7 +2806,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:39+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -2890,7 +2890,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:39+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -2976,7 +2976,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:40+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -3060,7 +3060,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:40+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -3146,7 +3146,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:40+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -3233,7 +3233,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:40+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": false,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -3319,7 +3319,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:40+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -3403,7 +3403,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:40+08:00",
+      "updatedAt": "2026-12-26T09:57:38+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -3487,7 +3487,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:40+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -3571,7 +3571,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:40+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -3655,7 +3655,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:40+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": false,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -3741,7 +3741,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:40+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -3828,7 +3828,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:40+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -3914,7 +3914,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:41+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -4000,7 +4000,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:41+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": false,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -4086,7 +4086,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:41+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -4170,7 +4170,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:41+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -4254,7 +4254,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:41+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": false,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -4340,7 +4340,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:41+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -4426,7 +4426,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:41+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -4512,7 +4512,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:41+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -4596,7 +4596,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:42+08:00",
+      "updatedAt": "2026-12-26T09:57:40+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -4682,7 +4682,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:41+08:00",
+      "updatedAt": "2026-12-26T09:57:39+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -4766,7 +4766,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:42+08:00",
+      "updatedAt": "2026-12-26T09:57:40+08:00",
       "shariah": true,
       "shariahSource": "SC — Senarai Sekuriti Patuh Syariah (2026-11-27)",
       "shariahListDate": "2026-11-27"
@@ -4850,7 +4850,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:42+08:00",
+      "updatedAt": "2026-12-26T09:57:40+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -4934,7 +4934,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:42+08:00",
+      "updatedAt": "2026-12-26T09:57:40+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -5018,7 +5018,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:42+08:00",
+      "updatedAt": "2026-12-26T09:57:40+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -5104,7 +5104,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:42+08:00",
+      "updatedAt": "2026-12-26T09:57:40+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -5188,7 +5188,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:42+08:00",
+      "updatedAt": "2026-12-26T09:57:40+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -5272,7 +5272,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:42+08:00",
+      "updatedAt": "2026-12-26T09:57:40+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -5356,7 +5356,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:42+08:00",
+      "updatedAt": "2026-12-26T09:57:40+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -5440,7 +5440,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:43+08:00",
+      "updatedAt": "2026-12-26T09:57:40+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -5524,7 +5524,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:43+08:00",
+      "updatedAt": "2026-12-26T09:57:40+08:00",
       "shariah": false,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -5608,7 +5608,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:43+08:00",
+      "updatedAt": "2026-12-26T09:57:40+08:00",
       "shariah": false,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -5692,7 +5692,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:43+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": false,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -5776,7 +5776,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:43+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": false,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -5860,7 +5860,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:43+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": false,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -5944,7 +5944,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:43+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -6030,7 +6030,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:43+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -6114,7 +6114,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:43+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": false,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -6198,7 +6198,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:43+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -6282,7 +6282,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:44+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -6366,7 +6366,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:44+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": false,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -6452,7 +6452,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:44+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -6536,7 +6536,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:44+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -6620,7 +6620,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:44+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -6704,7 +6704,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:44+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -6788,7 +6788,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:44+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": true,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
@@ -6874,7 +6874,7 @@
       "sampleDate": "2026-12-24",
       "sessionDate": "2026-12-24",
       "closeStale": false,
-      "updatedAt": "2026-12-26T00:50:44+08:00",
+      "updatedAt": "2026-12-26T09:57:41+08:00",
       "shariah": false,
       "shariahSource": "Heuristik AAOIFI (anggaran)",
       "shariahListDate": "2026-11-27"
